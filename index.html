@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+    <meta name="theme-color" content="#1a1a3e">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Шпаргалка">
+    <meta name="description" content="Шпаргалка по этическому анализу цифрового продукта Dodo Pizza">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icon-192.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon-192.svg">
+    <title>Шпаргалка — ЭЦМ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <button class="back-btn" id="backBtn" aria-label="Назад">&larr;</button>
+        <div class="header-title">Шпаргалка</div>
+    </header>
+
+    <main class="main-content">
+        <div class="menu-page" id="menuPage">
+            <div class="menu-grid" id="menuGrid"></div>
+        </div>
+
+        <div class="ticket-page" id="ticketPage">
+            <h1 class="ticket-title" id="ticketTitle"></h1>
+            <div id="ticketContent"></div>
+        </div>
+    </main>
+
+    <div class="install-banner" id="installBanner">
+        <div class="install-banner-text">Установите приложение для быстрого доступа</div>
+        <button class="install-btn" id="installBtn">Установить</button>
+        <button class="dismiss-btn" id="dismissBtn">&times;</button>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js').catch(function() {});
+        }
+    </script>
+</body>
+</html>

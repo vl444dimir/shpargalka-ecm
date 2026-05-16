@@ -1,0 +1,22 @@
+{
+  "name": "Шпаргалка — Этический анализ",
+  "short_name": "Шпаргалка",
+  "description": "Шпаргалка по этическому анализу цифрового продукта Dodo Pizza — 12 билетов",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0f23",
+  "theme_color": "#1a1a3e",
+  "icons": [
+    {
+      "src": "icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "icon-192.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
